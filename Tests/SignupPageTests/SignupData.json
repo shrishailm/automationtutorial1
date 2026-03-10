@@ -1,0 +1,18 @@
+{
+  "Singup":[{
+    "Name": "Newname2",
+    "Email": "newemail4@gmail.com"
+  }],
+
+
+  "Account":[{
+        "password": "abcd*123",
+        "firstName" : "fakheer",
+        "lastName" : "Javed",
+        "address": "Nema Residency",
+        "state": "Karnataka",
+        "city" : "Belagavi",
+        "zipcode": "233112",
+        "mobileNumber" : "1234567890"
+      }]
+}
